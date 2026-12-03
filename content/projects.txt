@@ -276,7 +276,7 @@ I 193 6401 638 399 pallet-tyre-iroko-16.jpg
 I 193 6816 638 399 pallet-tyre-iroko-17.jpg
 
 ## ago-identity | Applied Graphics Office | Graphic Identity, Print Design
-THUMB ago-identity-1.jpg
+THUMB ago-identity-thumb.jpg tall
 M Year: 2026
 M Client: Applied Graphics Office
 P Identity for the studio itself, built from print production marks. A registration target reduced to its simplest form, a circle in four quarters, and a wordmark with no ornament.

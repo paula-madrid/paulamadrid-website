@@ -197,12 +197,13 @@ def build():
 
     # home: two columns, filled top-down so the tall tile sits where it did
     cols, heights = [[], []], [0, 0]
-    order = ["formgiving-book", "pallet-tyre-iroko", "flowers-and-dogs-deck-of-cards", "park-residences", "3daysofdesign-visual-identity",
-             "geologic-map-of-the-near-side-of-the-moon", "formgiving-exhibition", "munsell-color-system",
-             "from-the-arctic-edge-to-ocean-bloom", "marijane", "bhq-signage-and-wayfinding", "sol-y-mar",
-             "the-architects-guide-to-the-galaxy", "homing-pigeons", "mitgera-11", "ago-identity"]
+    order = ["formgiving-book", "bhq-signage-and-wayfinding", "munsell-color-system", "marijane",
+             "3daysofdesign-visual-identity", "pallet-tyre-iroko", "mitgera-11", "from-the-arctic-edge-to-ocean-bloom",
+             "ago-identity", "sol-y-mar", "flowers-and-dogs-deck-of-cards", "formgiving-exhibition",
+             "the-architects-guide-to-the-galaxy", "geologic-map-of-the-near-side-of-the-moon", "homing-pigeons", "park-residences"]
     by = {p["slug"]: p for p in projects}
-    left = ["formgiving-book", "pallet-tyre-iroko", "3daysofdesign-visual-identity", "munsell-color-system", "marijane", "sol-y-mar", "homing-pigeons"]
+    left = ["formgiving-book", "munsell-color-system", "3daysofdesign-visual-identity", "from-the-arctic-edge-to-ocean-bloom",
+            "sol-y-mar", "flowers-and-dogs-deck-of-cards", "the-architects-guide-to-the-galaxy", "homing-pigeons"]
     for slug in order:
         p = by[slug]
         i = 0 if slug in left else 1
