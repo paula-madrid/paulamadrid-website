@@ -238,3 +238,51 @@ I 193 1843 312 195 mitgera-11-8.jpg
 I 520 1843 311 195 mitgera-11-9.jpg
 I 193 2054 638 399 mitgera-11-10.jpg
 I 193 2469 638 399 mitgera-11-11.jpg
+
+## park-residences | Park Residences | Editorial Design, Print Design, Project Documentation
+THUMB park-residences-1.jpg
+M Year: 2026
+M Client: Proforma Studio
+P Sales dossier for two timber buildings by Proforma Studio in an apricot orchard in Goght, Armenia. The architects’ drawings are redrawn as one set, from the site to each apartment.
+I 193 176 638 399 park-residences-1.jpg
+I 193 591 638 398 park-residences-2.jpg
+I 193 1005 638 399 park-residences-3.jpg
+I 193 1420 638 399 park-residences-4.jpg
+I 193 1835 638 399 park-residences-5.jpg
+I 193 2250 638 399 park-residences-6.jpg
+I 193 2665 638 399 park-residences-7.jpg
+I 193 3080 638 399 park-residences-8.jpg
+
+## pallet-tyre-iroko | Pallet, Tyre, Iroko | Editorial Design, Print Design, Project Documentation
+THUMB pallet-tyre-iroko-1.jpg
+M Year: 2016
+P Publication for a dwelling module in Makeni, Sierra Leone, built from pallets, used tyres and iroko. The construction drawings are redrawn alongside the site, climate and assembly sequence.
+I 193 176 638 399 pallet-tyre-iroko-1.jpg
+I 193 591 638 399 pallet-tyre-iroko-2.jpg
+I 193 1006 638 399 pallet-tyre-iroko-3.jpg
+I 193 1421 638 399 pallet-tyre-iroko-4.jpg
+I 193 1836 638 399 pallet-tyre-iroko-5.jpg
+I 193 2251 638 399 pallet-tyre-iroko-6.jpg
+I 193 2666 638 399 pallet-tyre-iroko-7.jpg
+I 193 3081 638 399 pallet-tyre-iroko-8.jpg
+I 193 3496 638 399 pallet-tyre-iroko-9.jpg
+I 193 3911 638 399 pallet-tyre-iroko-10.jpg
+I 193 4326 638 399 pallet-tyre-iroko-11.jpg
+I 193 4741 638 399 pallet-tyre-iroko-12.jpg
+I 193 5156 638 399 pallet-tyre-iroko-13.jpg
+I 193 5571 638 399 pallet-tyre-iroko-14.jpg
+I 193 5986 638 399 pallet-tyre-iroko-15.jpg
+I 193 6401 638 399 pallet-tyre-iroko-16.jpg
+I 193 6816 638 399 pallet-tyre-iroko-17.jpg
+
+## ago-identity | Applied Graphics Office | Graphic Identity, Print Design
+THUMB ago-identity-1.jpg
+M Year: 2026
+M Client: Applied Graphics Office
+P Identity for the studio itself, built from print production marks. A registration target reduced to its simplest form, a circle in four quarters, and a wordmark with no ornament.
+I 193 176 638 399 ago-identity-1.jpg
+I 193 591 638 399 ago-identity-2.jpg
+I 193 1006 638 399 ago-identity-3.jpg
+I 193 1421 638 399 ago-identity-4.jpg
+I 193 1836 638 399 ago-identity-5.jpg
+I 193 2251 638 399 ago-identity-6.jpg

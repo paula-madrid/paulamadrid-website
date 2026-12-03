@@ -197,12 +197,12 @@ def build():
 
     # home: two columns, filled top-down so the tall tile sits where it did
     cols, heights = [[], []], [0, 0]
-    order = ["formgiving-book", "flowers-and-dogs-deck-of-cards", "3daysofdesign-visual-identity",
+    order = ["formgiving-book", "pallet-tyre-iroko", "flowers-and-dogs-deck-of-cards", "park-residences", "3daysofdesign-visual-identity",
              "geologic-map-of-the-near-side-of-the-moon", "formgiving-exhibition", "munsell-color-system",
              "from-the-arctic-edge-to-ocean-bloom", "marijane", "bhq-signage-and-wayfinding", "sol-y-mar",
-             "the-architects-guide-to-the-galaxy", "homing-pigeons", "mitgera-11"]
+             "the-architects-guide-to-the-galaxy", "homing-pigeons", "mitgera-11", "ago-identity"]
     by = {p["slug"]: p for p in projects}
-    left = ["formgiving-book", "3daysofdesign-visual-identity", "munsell-color-system", "marijane", "sol-y-mar", "homing-pigeons"]
+    left = ["formgiving-book", "pallet-tyre-iroko", "3daysofdesign-visual-identity", "munsell-color-system", "marijane", "sol-y-mar", "homing-pigeons"]
     for slug in order:
         p = by[slug]
         i = 0 if slug in left else 1
