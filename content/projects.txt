@@ -52,6 +52,7 @@ I 193 1736 638 504 5497052/5c11e133-4c60-4ce1-897c-598021f775f8.jpg
 
 ## 3daysofdesign-visual-identity | 3daysofdesign Visual Identity | Graphic Identity
 THUMB 5726591/dd59e475-7e3a-4a67-af03-dd09c49e065c.jpg?cX=60&cY=120&cW=780&cH=1160 tall
+HOVER 5497052/0636c032-838e-46a9-91b8-1609593c9a61.jpg
 M Year: 2024
 M Client: 3daysofdesign
 P In 2024, the Danish architecture studio BIG was selected to design the graphic identity for the Scandinavian design festival 3daysofdesign. I had the opportunity to lead the project as Head of Graphic Design, working closely with the team to bring the concept to life.
@@ -90,7 +91,7 @@ C Original map by Don E. Wilhelms and John F. McCauley (1971)
 
 ## formgiving-exhibition | Formgiving Exhibition | Graphic Identity, Spatial Design, Print Design
 THUMB 5726591/e64e825d-5123-4c63-a3f6-2eae1b0eb238.jpg?cX=0&cY=149&cW=3314&cH=2387
-HOVER 5726591/f74cf1ca-29e7-4f58-a1ff-548ae5e16d50.png
+HOVER 5726591/da531411-e05d-4197-b5d7-c6b2300c931d.jpg
 M Year: 2019
 M While at: BIG - Bjarke Ingels Group
 P As the Lead Graphic Designer at Bjarke Ingels Group (BIG) in 2019, I was part of the team that developed the studio’s largest exhibition to date, held at the Danish Architecture Center in Copenhagen. I was primarily responsible for all the graphic collateral, including posters, flyers, and maps. Formgiving took visitors on a chronological journey -- from the Big Bang, through the evolution of life as we know it, and into the possibilities of the future.
@@ -120,6 +121,7 @@ I 193 848 638 880 5726591/9c27578b-73b9-47d7-8e12-5ea5f3a3d9ce.jpg
 
 ## from-the-arctic-edge-to-ocean-bloom | From the Arctic Edge to Ocean Bloom | Editorial Design, 3D Illustration
 THUMB 5726591/6c40a3e7-b4d1-4761-8881-5dbbe4065de0.jpg?cX=235&cY=203&cW=1830&cH=1318
+HOVER 5726591/73b4c696-ed6d-46b0-94bd-8ad3bb34456e.png
 M Year: 2022
 M While at: BIG - Bjarke Ingels Group
 P For this project, I developed the editorial concept and layout for the scientific publication documenting the Arctic Edge to Ocean Bloom ocean experiment. The book combines research-driven content with accessible visual storytelling to communicate the goals, methods, and significance of the expedition.
@@ -193,7 +195,7 @@ I 193 2616 638 408 5726591/715dfe15-425d-4f46-afd3-6951ff4f9eb2.png
 
 ## the-architects-guide-to-the-galaxy | The Architect’s Guide to the Galaxy | Editorial Design, 3D Illustration
 THUMB 5726591/e39a5ee0-68db-498d-a8a2-8e42a16cbc38.png
-HOVER 5726591/f39c3597-69fc-404f-a9fb-13e4d42bb2f5.jpg
+HOVER 5726591/e101ea7c-fdb4-4d45-9450-4c208127cac4.png
 M Year: 2018
 M While at: BIG - Bjarke Ingels Group
 P In 2017, BIG was commissioned to design a Martian prototype habitat in Dubai. The Architect's Guide to the Galaxy is a complementary project to this endeavor: the Mars Science City.
