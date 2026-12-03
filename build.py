@@ -71,6 +71,8 @@ def parse():
             p["thumb"] = parts[0]
             p["thumb_poster"] = parts[1] if len(parts) > 1 and not parts[1] == "tall" else None
             p["tall"] = "tall" in parts
+        elif kind == "HOVER":
+            p["hover"] = rest.strip()
         elif kind == "M":
             p["meta"].append(rest)
         elif kind in ("P", "C"):
@@ -190,6 +192,23 @@ def sidebar(rel):
 </aside>'''
 
 
+def stem(f):
+    m = re.search(r"([0-9a-f]{8})-", f)
+    return m.group(1) if m else f.split("?")[0]
+
+
+def hover_image(p):
+    """Second photo shown when hovering a home tile (desktop only). Set with HOVER, else the
+    first project image that isn't the thumbnail."""
+    if p.get("hover"):
+        return p["hover"]
+    thumb = stem(p["thumb"])
+    for b in p["blocks"]:
+        if b["k"] == "I" and stem(b["f"]) != thumb and not b["f"].startswith("C:"):
+            return b["f"]
+    return None
+
+
 def build():
     projects = parse()
     for d in [p["slug"] for p in projects] + ["cv", "bhq-signange-and-wayfinding"]:
@@ -212,6 +231,10 @@ def build():
                      f'preload="metadata" aria-label="{e(p["title"])}"></video>')
         else:
             media = img_tag(p["thumb"], 312, 464 if p["tall"] else 224, "", p["title"], eager=heights[i] < 500)
+        alt = hover_image(p)
+        if alt and not media.startswith("<video"):
+            s_alt = src(alt)
+            media += f'<img class="alt" src="{e(s_alt)}" alt="" loading="lazy" decoding="async">'
         cols[i].append(f'<a class="tile{" tall" if p["tall"] else ""}" href="{slug}/" style="order:{order.index(slug)}">{media}<span>{e(p["title"])}</span></a>')
         heights[i] += 464 if p["tall"] else 224
     grid = "".join(f'<div class="col">{"".join(c)}</div>' for c in cols)

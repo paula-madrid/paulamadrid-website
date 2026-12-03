@@ -9,6 +9,7 @@
 #                                          tops line up sit side by side)
 #   V x y w h video.mp4 poster.jpg         a looping video
 #   THUMB file [tall]                      the home page thumbnail
+#   HOVER file                             photo shown when hovering the thumbnail (desktop)
 #
 # Image files live in img/. Readymag files are named after their Readymag id.
 
@@ -75,6 +76,7 @@ I 520 3240 311 368 5726591/6338cf79-1a2a-4e29-9ba1-15569b9d90a3.jpg
 
 ## geologic-map-of-the-near-side-of-the-moon | Geologic Map of the Near Side of the Moon | Infographic Design
 THUMB 5726591/cf27389b-830c-4ae3-b627-a3d440e788e4.jpg?cX=118&cY=122&cW=2221&cH=1600
+HOVER 5726591/ed47e820-a3f3-4260-93cd-4ba9dd6809c7.png
 M Year: 2024
 M Client: Passion Project
 P I recreated this geologic map of the Moon’s near side, originally published in 1971 by Don E. Wilhelms and John F. McCauley for the U.S. Geological Survey. Using tools like Illustrator and Photoshop, I aimed to modernize the design using a different color palette, while preserving the intricate details of the original. This project blends historical lunar cartography with contemporary graphic design, bringing vintage scientific data into a fresh visual context.
@@ -88,6 +90,7 @@ C Original map by Don E. Wilhelms and John F. McCauley (1971)
 
 ## formgiving-exhibition | Formgiving Exhibition | Graphic Identity, Spatial Design, Print Design
 THUMB 5726591/e64e825d-5123-4c63-a3f6-2eae1b0eb238.jpg?cX=0&cY=149&cW=3314&cH=2387
+HOVER 5726591/f74cf1ca-29e7-4f58-a1ff-548ae5e16d50.png
 M Year: 2019
 M While at: BIG - Bjarke Ingels Group
 P As the Lead Graphic Designer at Bjarke Ingels Group (BIG) in 2019, I was part of the team that developed the studio’s largest exhibition to date, held at the Danish Architecture Center in Copenhagen. I was primarily responsible for all the graphic collateral, including posters, flyers, and maps. Formgiving took visitors on a chronological journey -- from the Big Bang, through the evolution of life as we know it, and into the possibilities of the future.
@@ -148,6 +151,7 @@ I 193 4384 638 384 5726591/45724103-1afc-454c-8a4d-b2eb47246244.jpg
 
 ## marijane | Marijane | Graphic Identity, Logo Design
 THUMB 5726591/d2d6530c-eb4e-414b-a097-787dbb69dff1.jpg?cX=244&cY=183&cW=1944&cH=1396
+HOVER 5726591/9674d34a-d33a-402c-8381-d692cfbc1abb.jpg
 M Year: 2025
 M Client: Marijane
 P I had the pleasure of working with Beata on the rebranding of her CBD shop in Wrocław, Poland. The goal was to move away from stereotypical cannabis branding and create a visual identity that felt fresh, feminine, and approachable.
@@ -189,6 +193,7 @@ I 193 2616 638 408 5726591/715dfe15-425d-4f46-afd3-6951ff4f9eb2.png
 
 ## the-architects-guide-to-the-galaxy | The Architect’s Guide to the Galaxy | Editorial Design, 3D Illustration
 THUMB 5726591/e39a5ee0-68db-498d-a8a2-8e42a16cbc38.png
+HOVER 5726591/f39c3597-69fc-404f-a9fb-13e4d42bb2f5.jpg
 M Year: 2018
 M While at: BIG - Bjarke Ingels Group
 P In 2017, BIG was commissioned to design a Martian prototype habitat in Dubai. The Architect's Guide to the Galaxy is a complementary project to this endeavor: the Mars Science City.
@@ -277,6 +282,7 @@ I 193 6816 638 399 pallet-tyre-iroko-17.jpg
 
 ## ago-identity | Applied Graphics Office | Graphic Identity, Print Design
 THUMB ago-identity-thumb.jpg tall
+HOVER ago-identity-6.jpg
 M Year: 2026
 M Client: Applied Graphics Office
 P Identity for the studio itself, built from print production marks. A registration target reduced to its simplest form, a circle in four quarters, and a wordmark with no ornament.
