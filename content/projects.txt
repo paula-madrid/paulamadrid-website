@@ -175,11 +175,14 @@ P In this project, I focused on designing a comprehensive iconography and signag
 I 193 184 638 328 5726591/20fe37ad-9e99-4937-a219-07020ad4e0c9.jpg
 P The main users of this building are employees, who will quickly become familiar with the layout within a short time, and clients or visitors, who will generally be guided rather than navigating on their own. Because of this, extensive signage is not necessary here, unlike in public buildings with many one-time or infrequent visitors, where clear wayfinding systems are essential.
 I 193 584 638 510 bhq-signage-grid.webp
-I 193 1110 638 152 5726591/80cbd5c6-526c-451b-b8fc-9231f535e30e.jpg
+I 193 1110 638 399 bhq-signage-2.jpg
+I 193 1525 638 399 bhq-signage-3.jpg
+I 193 1940 638 399 bhq-signage-4.jpg
+I 193 2355 638 152 5726591/80cbd5c6-526c-451b-b8fc-9231f535e30e.jpg
 P The iconography was developed using the same design details as the typeface TWK Everett, which is the font the company uses across its branding. Below, we can see a complete package of the icons.
-I 193 1326 638 384 5726591/6e570233-6cd2-4221-ae99-15118ad4da39.jpg
-I 193 1726 638 264 5726591/21f58649-1d93-44f6-b5a0-4994c67c3666.jpg
-I 193 2006 638 448 5726591/acf42e57-e289-44e6-86cc-862d7245b5ad.jpg
+I 193 2571 638 384 5726591/6e570233-6cd2-4221-ae99-15118ad4da39.jpg
+I 193 2971 638 264 5726591/21f58649-1d93-44f6-b5a0-4994c67c3666.jpg
+I 193 3251 638 448 5726591/acf42e57-e289-44e6-86cc-862d7245b5ad.jpg
 
 ## sol-y-mar | Sol & Mar | Graphic Identity, Logo Design
 THUMB 5726591/b076a277-6357-45bc-8a0e-e5bc23cc9d63.png
