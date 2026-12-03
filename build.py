@@ -238,7 +238,7 @@ def build():
         cols[i].append(f'<a class="tile{" tall" if p["tall"] else ""}" href="{slug}/" style="order:{order.index(slug)}">{media}<span>{e(p["title"])}</span></a>')
         heights[i] += 464 if p["tall"] else 224
     grid = "".join(f'<div class="col">{"".join(c)}</div>' for c in cols)
-    home = f'{sidebar("")}\n<main class="grid">{grid}</main>'
+    home = f'{sidebar("")}\n<main class="grid">{grid}</main>\n<p class="copy foot">© {YEAR} paula madrid</p>'
     (ROOT / "index.html").write_text(page("paula madrid", home, "", "Paula Madrid is a graphic designer and illustrator based in Copenhagen.", "home"))
 
     # projects
@@ -283,7 +283,8 @@ def build():
     <h2>Talks &amp; showcases</h2>{"".join(f"<p>{t}</p>" for t in CV_TALKS)}</section>
   <section><h2>Education</h2>{two(CV_EDUCATION)}
     <h2>Complementary training</h2>{two(CV_TRAINING)}</section>
-</main>'''
+</main>
+<p class="copy foot">© {YEAR} paula madrid</p>'''
     (ROOT / "cv").mkdir()
     (ROOT / "cv" / "index.html").write_text(page("paula madrid — CV", cv, "../", "CV of Paula Madrid, graphic designer and illustrator in Copenhagen.", "cvpage"))
     print(f"built home, CV and {len(projects)} projects ({'remote' if REMOTE else 'local where available'} images)")
