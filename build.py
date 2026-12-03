@@ -232,7 +232,7 @@ def build():
         else:
             media = img_tag(p["thumb"], 312, 464 if p["tall"] else 224, "", p["title"], eager=heights[i] < 500)
         alt = hover_image(p)
-        if alt and not media.startswith("<video"):
+        if alt:
             s_alt = src(alt)
             media += f'<img class="alt" src="{e(s_alt)}" alt="" loading="lazy" decoding="async">'
         cols[i].append(f'<a class="tile{" tall" if p["tall"] else ""}" href="{slug}/" style="order:{order.index(slug)}">{media}<span>{e(p["title"])}</span></a>')

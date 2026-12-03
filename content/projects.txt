@@ -110,6 +110,7 @@ I 193 3672 638 1024 5726591/de5ad9c0-86e9-497d-a263-acf716c94012.jpg
 
 ## munsell-color-system | Munsell Color System | Infographic Design
 THUMB munsell-color-system-1.mp4 munsell-color-system-1.jpg
+HOVER 5726591/9450eb9e-46e2-4422-b44d-9fc449f3b761.jpg
 M Year: 2024
 M Client: Passion Project
 P This infographic visually explores the Munsell Color System, invented by American artist and educator Albert H. Munsell in the early 20th century. The system classifies colors based on three key attributes: hue, value, and chroma. Modeled using Rhinoceros 3D software and further refined with Adobe Illustrator and InDesign, this project translates the complexities of color theory into a clear, engaging visual format. It offers an insightful guide to understanding color relationships and their practical applications in art, design, and science.
@@ -167,17 +168,18 @@ I 193 1712 638 408 5726591/54a080d9-689e-4d7b-8a88-49d1142ba8ad.jpg
 
 ## bhq-signage-and-wayfinding | BHQ Signage & Wayfinding | Signage & Wayfinding, Icon Design
 THUMB bhq-signage-1.mp4 bhq-signage-1.jpg
+HOVER 5726591/acf42e57-e289-44e6-86cc-862d7245b5ad.jpg
 M Year: 2022
 M While at: BIG - Bjarke Ingels Group
 P In this project, I focused on designing a comprehensive iconography and signage system for the new headquarters of the architecture studio BIG - Bjarke Ingels Group, emphasizing clarity, usability, and visual consistency. The elements were developed to align with the office’s visual identity, featuring black and white icons inspired by the ones on BIG’s website for their project portfolio and other visual materials. The icons were designed not only to guide but also to convey a sense of character, bringing personality to the wayfinding system and reflecting the creative spirit of the studio.
 I 193 184 638 328 5726591/20fe37ad-9e99-4937-a219-07020ad4e0c9.jpg
 P The main users of this building are employees, who will quickly become familiar with the layout within a short time, and clients or visitors, who will generally be guided rather than navigating on their own. Because of this, extensive signage is not necessary here, unlike in public buildings with many one-time or infrequent visitors, where clear wayfinding systems are essential.
-I 193 584 638 312 5726591/cb3cf7a2-48c2-4ea9-9f23-9298172a737a.jpg
-I 193 912 638 152 5726591/80cbd5c6-526c-451b-b8fc-9231f535e30e.jpg
+I 193 584 638 510 bhq-signage-grid.webp
+I 193 1110 638 152 5726591/80cbd5c6-526c-451b-b8fc-9231f535e30e.jpg
 P The iconography was developed using the same design details as the typeface TWK Everett, which is the font the company uses across its branding. Below, we can see a complete package of the icons.
-I 193 1128 638 384 5726591/6e570233-6cd2-4221-ae99-15118ad4da39.jpg
-I 193 1528 638 264 5726591/21f58649-1d93-44f6-b5a0-4994c67c3666.jpg
-I 193 1808 638 448 5726591/acf42e57-e289-44e6-86cc-862d7245b5ad.jpg
+I 193 1326 638 384 5726591/6e570233-6cd2-4221-ae99-15118ad4da39.jpg
+I 193 1726 638 264 5726591/21f58649-1d93-44f6-b5a0-4994c67c3666.jpg
+I 193 2006 638 448 5726591/acf42e57-e289-44e6-86cc-862d7245b5ad.jpg
 
 ## sol-y-mar | Sol & Mar | Graphic Identity, Logo Design
 THUMB 5726591/b076a277-6357-45bc-8a0e-e5bc23cc9d63.png
