@@ -235,11 +235,11 @@ I 193 624 638 248 5726591/c09b5d5b-884c-4a70-8a33-e9f8bfdea073.jpg
 I 193 888 638 288 5726591/bb0a0485-b779-429e-a8cc-f26cc757f0c8.jpg
 I 193 1192 638 480 5726591/3d6f4e70-68ef-4a6d-a10b-c1bbb3d11862.jpg
 
-## mitgera-11 | Mitgera 11 | Graphic Identity, Editorial Design, Print Design
+## mitgera-11 | Mitgera 11 | Graphic Identity, Editorial Design, Print Design, Web Design
 THUMB mitgera-11-1.jpg
 M Year: 2026
 M Client: Llavor Homes
-P Identity and sales dossier for Mitgera 11, a twenty-two-home development in Tarragona’s Part Baixa. The name, Catalan for party wall, sets the tone for the wordmark and for a boxed ring binder covering the location, the building, the apartment types and the specifications.
+P Identity, sales dossier and website for Mitgera 11, a twenty-two-home development in Tarragona’s Part Baixa. The name, Catalan for party wall, sets the tone for the wordmark and for a boxed ring binder covering the location, the building, the apartment types and the specifications.
 I 193 176 638 399 mitgera-11-1.jpg
 I 193 591 312 195 mitgera-11-2.jpg
 I 520 591 311 195 mitgera-11-3.jpg
