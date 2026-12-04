@@ -19,7 +19,7 @@ M Year: 2020
 M While at: BIG - Bjarke Ingels Group
 P As the Lead Graphic Designer at Bjarke Ingels Group (BIG), I led the team that developed this catalogue, which accompanied the <a href="../formgiving-exhibition/">exhibition of the same name</a> at the Danish Architecture Center in Copenhagen.
 P Formgiving is a visionary attempt to look at the horizon of time. The Danish word for “design” is “formgivning,” which literally means to give form to that which has not yet taken shape. In other words, to give form to the future. Using our power to give form, rather than allowing the future to take shape, is more important now than ever, as humankind’s impact on the planet continues to increase and pose ever greater challenges to all life forms.
-P Team: Paula Madrid, Geetika Bhutani, Ipek Akin, Jesslyn Guntur, Morgan Day
+P Team: Geetika Bhutani, Ipek Akin, Jesslyn Guntur, Morgan Day
 I 193 232 638 360 5497052/2d07107f-4c01-4d85-8d63-e90c4db46a8b.jpg
 P The book is presented in a timeline, stretching from the Big Bang into the most distant future. Projects are structured around six strands of evolution: “Making,” “Sensing,” “Sustaining,” “Thinking,” “Healing,” and “Moving” the multimedia-based, interdisciplinary concepts encompassing the building industry.
 I 193 654 638 136 5726591/228d48ae-202f-4000-8050-75edc96a5baa.png
@@ -205,6 +205,7 @@ M Year: 2018
 M While at: BIG - Bjarke Ingels Group
 P In 2017, BIG was commissioned to design a Martian prototype habitat in Dubai. The Architect's Guide to the Galaxy is a complementary project to this endeavor: the Mars Science City.
 P The goal of the book was to inspire people curious about space exploration. But instead of creating a classic scientific manual, we wanted to highlight the unique challenges and opportunities of designing architecture on other planets—while presenting it in a more accessible, user-friendly way.
+P Team: Alex Niemantsverdriet, Dimitrie Grigorescu, Scott Moon
 I 193 185 638 391 5726591/d3e27046-12fd-4902-a85d-5ccc65608e0a.png
 P We started by conducting in-depth research on the many planets and moons in our solar system, examining their conditions in terms of temperature, radiation, atmosphere, gravity, and more. One of our team members, who previously worked at SpaceX, helped ensure the information was as accurate as possible. In the end, we identified eight potential candidates—planets and moons—where human life might be able to thrive.
 I 193 656 312 255 5726591/f39c3597-69fc-404f-a9fb-13e4d42bb2f5.jpg
